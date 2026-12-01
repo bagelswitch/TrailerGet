@@ -59,7 +59,7 @@ namespace TrailerGet
 
                 if (!File.Exists($"{baseName}.webm") && !File.Exists($"{baseName}.mkv") && !File.Exists($"{baseName}.mp4"))
                 {
-                    Console.WriteLine($"\n\nFetching trailers for {moviePath}");
+                    //Console.WriteLine($"\n\nFetching trailers for {moviePath}");
 
                     if (File.Exists(nfoName))
                     {
@@ -123,7 +123,7 @@ namespace TrailerGet
                     }
                 } else
                 {
-                    Console.WriteLine($"\n\nSkipping download for {moviePath}, trailers/trailer1 already exists!");
+                    //Console.WriteLine($"\n\nSkipping download for {moviePath}, trailers/trailer1 already exists!");
                 }
             }
         }
